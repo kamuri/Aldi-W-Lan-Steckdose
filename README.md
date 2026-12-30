@@ -50,7 +50,9 @@ python stecker.py funk <IP> <MAC> aus    --adresse A1B2C3 --kanal B
 python stecker.py funk <IP> <MAC> dimmen --adresse A1B2C3 --wert 5
 ```
 
-**Stand:** Der Stecker nimmt die Befehle an (`08 00`). Mit einem echten Funkempfaenger ist es noch nicht getestet. Funk ist eine Einbahnstrasse, eine Rueckmeldung gibt es nicht.
+Beim Anlernen zeigt das Programm eine Funkadresse an, die man sich notieren muss. Enter erst druecken, waehrend die Funksteckdose im Lernmodus ist.
+
+**Getestet:** Anlernen, Ein und Aus mit der Funksteckdose **DIS-119** (Easy Home, 433,92 MHz). Dimmen und die Kanaele B bis D sind aus der App uebernommen, aber nicht mit einem Geraet getestet. Der Stecker bestaetigt nur, dass er den Funkbefehl angenommen hat (`08 00`). Ob die Funksteckdose geschaltet hat, erfaehrt er nicht.
 
 ## ioBroker
 
@@ -73,7 +75,7 @@ Schluessel und IV sind bei allen Steckern `0123456789abcdef`, Auffuellung PKCS7.
 | `02` | `00 00 00 00` | Zustand: `FF` ein, `00` aus, `40` aus nach Stromunterbrechung | ja |
 | `04` | `00 00` | Zeitschaltuhr lesen, 11 Plaetze zu 8 Byte | ja |
 | `06` | | Meldung des Steckers nach dem Schalten | ja |
-| `08` | `<Adresse, 3 Byte> <Code>` | Funk: `60`-`63` ein, `70`-`73` aus (Kanal A-D), `00 <0-15>` dimmen | nur Annahme |
+| `08` | `<Adresse, 3 Byte> <Code>` | Funk: `60`-`63` ein, `70`-`73` aus (Kanal A-D), `00 <0-15>` dimmen | Ein/Aus Kanal A |
 | `0A` | | Anwesenheitsschutz lesen | ja |
 | `23` | `<MAC oder FF...>` | Suche | ja |
 | `62` | | Version | ja |
