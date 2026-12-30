@@ -63,6 +63,7 @@ Wird er nicht gefunden: [in ein WLAN bringen](docs/anmelden.md) oder [Fehlersuch
 - [Funksteckdosen schalten](docs/funk.md)
 - [ioBroker einrichten](docs/iobroker.md)
 - [Fehlersuche und LED-Anzeigen](docs/fehlersuche.md)
+- [Weboberfläche des Steckers](docs/weboberflaeche.md)
 - [Protokoll](docs/protokoll.md)
 
 | Datei | Zweck |
@@ -75,7 +76,8 @@ Wird er nicht gefunden: [in ein WLAN bringen](docs/anmelden.md) oder [Fehlersuch
 ## Sicherheit
 
 - **Jeder im selben Netz kann die Stecker schalten.** Es gibt kein Passwort, und der Schlüssel ist bei allen Geräten gleich.
-- Deshalb nichts anschließen, was unbeaufsichtigt gefährlich wird, zum Beispiel Heizgeräte.
+- **Standardpasswort ändern:** Der Stecker hat eine [Weboberfläche](docs/weboberflaeche.md) mit dem Login `admin` / `admin`, in der laut Forum auch das WLAN-Passwort steht.
+- Nichts anschließen, was unbeaufsichtigt gefährlich wird, zum Beispiel Heizgeräte.
 - Die Stecker nicht aus dem Internet erreichbar machen, am besten in ein eigenes Netz für Smart-Home-Geräte stellen.
 - Beim Anmelden wird das WLAN-Passwort praktisch ungeschützt gefunkt. So arbeitet das Verfahren des Herstellers, daran kann dieses Projekt nichts ändern.
 
