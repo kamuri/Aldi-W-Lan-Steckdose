@@ -79,9 +79,13 @@ Wird er nicht gefunden: [in ein WLAN bringen](docs/anmelden.md) oder [Fehlersuch
 - Die Stecker nicht aus dem Internet erreichbar machen, am besten in ein eigenes Netz für Smart-Home-Geräte stellen.
 - Beim Anmelden wird das WLAN-Passwort praktisch ungeschützt gefunkt. So arbeitet das Verfahren des Herstellers, daran kann dieses Projekt nichts ändern.
 
+## Dank
+
+Die ursprünglichen Befehle zum Ein- und Ausschalten über UDP-Port 8530 hat **Heiko** 2016 im [Forum von mikrocontroller.net](https://www.mikrocontroller.net/topic/406749) veröffentlicht. Sie waren der Ausgangspunkt für dieses Projekt.
+
 ## Rechtliches
 
-Privates Projekt ohne Verbindung zu Aldi, INTER-UNION, Lierda oder den Entwicklern der App. Alle Namen gehören ihren Inhabern. Das Protokoll wurde durch eigene Netzwerkmitschnitte und Analyse der App ermittelt, damit vorhandene Geräte nutzbar bleiben. Die App selbst ist nicht enthalten. Nutzung auf eigene Gefahr.
+Privates Projekt ohne Verbindung zu Aldi, INTER-UNION, Lierda oder den Entwicklern der App. Alle Namen gehören ihren Inhabern. Das übrige Protokoll wurde durch Analyse der App und Versuche an eigenen Geräten ermittelt, damit vorhandene Geräte nutzbar bleiben. Die App selbst ist nicht enthalten. Nutzung auf eigene Gefahr.
 
 ## Lizenz
 

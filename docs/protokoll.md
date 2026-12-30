@@ -2,7 +2,7 @@
 
 [Zurück zur Übersicht](../README.md)
 
-Ermittelt aus eigenen Netzwerkmitschnitten und der Analyse der App-Versionen 1.2.8 und 2.0. Alle Werte sind hexadezimal, sofern nicht anders angegeben. „Aus der App“ heißt: im App-Code gefunden, aber nicht an einem Gerät geprüft.
+Ausgangspunkt waren die Schaltbefehle, die Heiko 2016 auf [mikrocontroller.net](https://www.mikrocontroller.net/topic/406749) veröffentlicht hat. Der Rest wurde aus den App-Versionen 1.2.8 und 2.0 und durch Versuche an eigenen Geräten ermittelt. Alle Werte sind hexadezimal, sofern nicht anders angegeben. „Aus der App“ heißt: im App-Code gefunden, aber nicht an einem Gerät geprüft.
 
 ## Steuerung
 
