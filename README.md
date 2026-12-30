@@ -85,3 +85,7 @@ Die Anmeldung nutzt Lierda "EasyJoine" (Multicast 228.x.x.x, Port 8888) und Hi-F
 Der Schluessel ist oeffentlich bekannt und bei allen Geraeten gleich. **Jeder im selben Netz kann die Stecker schalten.** Deshalb nichts Gefaehrliches wie Heizgeraete anschliessen und die Stecker nicht aus dem Internet erreichbar machen. Beim Anmelden wird das WLAN-Passwort praktisch ungeschuetzt gefunkt, das ist Teil des Verfahrens.
 
 Kein offizielles Projekt von Aldi, INTER-UNION oder Lierda. Nutzung auf eigene Gefahr.
+
+## Lizenz
+
+[MIT](LICENSE): frei nutzbar, auch zum Aendern und Weitergeben.
