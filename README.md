@@ -83,11 +83,11 @@ Wird er nicht gefunden: [in ein WLAN bringen](docs/anmelden.md) oder [Fehlersuch
 
 ## Dank
 
-Die ursprünglichen Befehle zum Ein- und Ausschalten über UDP-Port 8530 hat **Heiko** 2016 im [Forum von mikrocontroller.net](https://www.mikrocontroller.net/topic/406749) veröffentlicht. Sie waren der Ausgangspunkt für dieses Projekt.
+Die ursprünglichen Befehle zum Ein- und Ausschalten über UDP-Port 8530 hat **Heiko** 2016 im [Forum von mikrocontroller.net](https://www.mikrocontroller.net/topic/406749) veröffentlicht. Sie waren der Ausgangspunkt für dieses Projekt. Die Befehle für die eigenen Stecker wurden damals auf dieser Grundlage mit Wireshark mitgeschnitten, weil der Aufbau der Pakete noch nicht bekannt war.
 
 ## Rechtliches
 
-Privates Projekt ohne Verbindung zu Aldi, INTER-UNION, Lierda oder den Entwicklern der App. Alle Namen gehören ihren Inhabern. Das übrige Protokoll wurde durch Analyse der App und Versuche an eigenen Geräten ermittelt, damit vorhandene Geräte nutzbar bleiben. Die App selbst ist nicht enthalten. Nutzung auf eigene Gefahr.
+Privates Projekt ohne Verbindung zu Aldi, INTER-UNION, Lierda oder den Entwicklern der App. Alle Namen gehören ihren Inhabern. Das Protokoll wurde durch eigene Netzwerkmitschnitte, Analyse der App und Versuche an eigenen Geräten ermittelt, damit vorhandene Geräte nutzbar bleiben. Die App selbst ist nicht enthalten. Nutzung auf eigene Gefahr.
 
 ## Lizenz
 
